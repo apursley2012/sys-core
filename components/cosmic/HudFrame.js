@@ -1,0 +1,1 @@
+import{j as a}from"../../assets/jsx-runtime.js";const c=({children:e,className:r="",title:s})=>a.jsxs("div",{className:`hud-border bg-space-black/80 backdrop-blur-sm p-6 ${r}`,children:[s&&a.jsxs("div",{className:"absolute -top-3 left-4 bg-space-black px-2 text-xs font-mono text-cyan-signal tracking-widest",children:["[",s,"]"]}),e]});export{c as H};
